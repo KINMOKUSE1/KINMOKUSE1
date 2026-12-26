@@ -1,3 +1,1 @@
-<p align="center">
-  <img src="./snow-train.svg" width="100%" alt="Snow Train" />
-</p>
+<img src="./assets/snow-train-full-loop.gif" width="100%" alt="Snow Train" />
